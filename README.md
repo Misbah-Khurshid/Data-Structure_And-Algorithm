@@ -1,99 +1,100 @@
-# Data-Structure_And-Algorithm
-## Introduction
-This project contains 7 basic Data Structures programs written in C++. These programs help beginners understand arrays, searching techniques, insertion, deletion, and linked lists.
+#Data Structures and Algorithms
+# Data Structures Using C++
 
-## Topics Covered
+## Project Description
+This project contains 9 basic Data Structures programs written in C++. It covers arrays, insertion, deletion, searching techniques, and linked lists.
+
+Each program is created in a separate C++ file for easy understanding and execution.
+
+## Programs Included
 
 ### 1. Array Basic
-- Declare an array.
+**File Name:** `Array_Basic.cpp`
+
+- Declare and initialize an array.
 - Take input from the user.
 - Display array elements.
 
-**File:** `array.cpp`
+### 2. Array Insertion By Reference
+**File Name:** `ArrayInsertion_ByReference.cpp`
 
-### 2. Insertion in Array
-Insertion means adding a new element to an array.
+- Insert an element using a specific index or position.
+- Shift elements to the right.
+- Update the array size.
 
-**A. Insertion by Value**
-- Enter an existing value.
-- Insert a new value after it.
+### 3. Array Insertion By Value
+**File Name:** `ArrayInsertion_ByValue.cpp`
+
+- Search for an existing value.
+- Insert a new element after the given value.
 - Shift elements to the right.
 
-**B. Insertion by Address / Index**
-- Enter the position (index).
-- Insert a new element at that position.
-- Shift elements to the right.
+### 4. Array Deletion By Reference
+**File Name:** `ArrayDeletion_ByReference.cpp`
 
-**File:** `insertion.cpp`
+- Delete an element using its index.
+- Shift remaining elements to the left.
+- Update the array size.
 
-### 3. Deletion in Array
-Deletion means removing an element from an array.
+### 5. Array Deletion By Value
+**File Name:** `ArrayDeletion_ByValue.cpp`
 
-**A. Deletion by Value**
-- Enter the value to delete.
-- Search for that value.
-- Remove the element.
-
-**B. Deletion by Address / Index**
-- Enter the index.
-- Delete the element at that position.
+- Search for a specific value.
+- Delete the matching element.
 - Shift remaining elements to the left.
 
-**File:** `deletion.cpp`
+### 6. Linear Search
+**File Name:** `LinearSearch.cpp`
 
-### 4. Linear Search
 - Search an element one by one.
-- Display its index if found.
-- Display not found if the element does not exist.
+- Display the index if the element is found.
+- Display a not found message if the element does not exist.
 
-**File:** `linear.cpp`
+### 7. Binary Search
+**File Name:** `BinarySearch.cpp`
 
-### 5. Binary Search
 - Search an element in a sorted array.
 - Use Start, End, and Mid.
-- Reduce the search area by half each time.
-
-**File:** `binary.cpp`
+- Reduce the search range by half.
 
 **Note:** Binary Search works only on sorted arrays.
 
-### 6. Singly Linked List
+### 8. Singly Linked List
+**File Name:** `SinglyLinkedList.cpp`
+
 - Create nodes.
-- Store data in each node.
-- Connect nodes using the next pointer.
+- Store data in nodes.
+- Connect nodes using the Next pointer.
 - Insert nodes at the end.
-- Display the linked list.
+- Display linked list elements.
 
-**File:** `singly.cpp`
+### 9. Doubly Linked List
+**File Name:** `DoublyLinkedList.cpp`
 
-### 7. Doubly Linked List
 - Create nodes.
-- Store data in each node.
-- Use previous and next pointers.
+- Use Previous and Next pointers.
 - Insert nodes at the end.
 - Display elements in forward and backward directions.
-
-**File:** `doubly.cpp`
 
 ---
 
 ## Requirements
-- C++ Compiler (GCC / G++)
+
+- C++ Compiler (G++)
 - Visual Studio Code or any C++ IDE
 - Windows, Linux, or macOS
 
 ## How to Compile and Run
 
 ### Step 1: Open Terminal
-
-Open your project folder in VS Code and open the terminal.
+Open your project folder in Visual Studio Code and open the terminal.
 
 ### Step 2: Compile the Program
 
-Example for Array:
+Example:
 
 ```bash
-g++ array.cpp -o array
+g++ Array_Basic.cpp -o Array_Basic
 ```
 
 ### Step 3: Run the Program
@@ -101,28 +102,38 @@ g++ array.cpp -o array
 For Windows:
 
 ```bash
-.\array.exe
+.\Array_Basic.exe
 ```
 
 For Linux:
 
 ```bash
-./array
+./Array_Basic
 ```
 
 ---
 
-## Compile and Run Commands for All Programs
+## Compile Commands for All Programs
 
-| Program | Compile Command | Run Command (Windows) |
-|---|---|---|
-| Array | `g++ array.cpp -o array` | `.\array.exe` |
-| Insertion | `g++ insertion.cpp -o insertion` | `.\insertion.exe` |
-| Deletion | `g++ deletion.cpp -o deletion` | `.\deletion.exe` |
-| Linear Search | `g++ linear.cpp -o linear` | `.\linear.exe` |
-| Binary Search | `g++ binary.cpp -o binary` | `.\binary.exe` |
-| Singly Linked List | `g++ singly.cpp -o singly` | `.\singly.exe` |
-| Doubly Linked List | `g++ doubly.cpp -o doubly` | `.\doubly.exe` |
+```bash
+g++ Array_Basic.cpp -o Array_Basic
+
+g++ ArrayInsertion_ByReference.cpp -o ArrayInsertion_ByReference
+
+g++ ArrayInsertion_ByValue.cpp -o ArrayInsertion_ByValue
+
+g++ ArrayDeletion_ByReference.cpp -o ArrayDeletion_ByReference
+
+g++ ArrayDeletion_ByValue.cpp -o ArrayDeletion_ByValue
+
+g++ LinearSearch.cpp -o LinearSearch
+
+g++ BinarySearch.cpp -o BinarySearch
+
+g++ SinglyLinkedList.cpp -o SinglyLinkedList
+
+g++ DoublyLinkedList.cpp -o DoublyLinkedList
+```
 
 ## Project Folder Structure
 
@@ -130,22 +141,31 @@ For Linux:
 Data-Structures/
 │
 ├── README.md
-├── array.cpp
-├── insertion.cpp
-├── deletion.cpp
-├── linear.cpp
-├── binary.cpp
-├── singly.cpp
-└── doubly.cpp
+│
+├── Array_Basic.cpp
+├── ArrayInsertion_ByReference.cpp
+├── ArrayInsertion_ByValue.cpp
+├── ArrayDeletion_ByReference.cpp
+├── ArrayDeletion_ByValue.cpp
+│
+├── LinearSearch.cpp
+├── BinarySearch.cpp
+│
+├── SinglyLinkedList.cpp
+└── DoublyLinkedList.cpp
 ```
 
 ## Learning Objectives
+
 - Understand basic arrays.
 - Learn insertion and deletion operations.
 - Understand linear and binary searching.
 - Learn singly linked lists.
 - Learn doubly linked lists.
-- Practice C++ programming.
+- Improve C++ programming skills.
 
 ## Conclusion
-This project provides practical knowledge of basic Data Structures using C++. Each program is separate and can be compiled and executed independently.
+
+This project provides practical knowledge of basic Data Structures using C++. All 9 programs are stored in separate files and can be compiled and executed independently.
+
+
